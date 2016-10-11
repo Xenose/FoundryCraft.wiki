@@ -1,0 +1,31 @@
+## Ores
+* Aluminium
+* Cobalt
+* Copper
+* Lead
+* Lithium
+* Magnesium
+* Nickel
+* Platinum
+* Silver
+* Tin
+* Titanium
+* Tungsten
+* Uranium
+* Zinc
+
+## Metal Blocks	
+* Aluminium
+* Cobalt
+* Copper
+* Lead
+* Lithium
+* Magnesium
+* Nickel
+* Platinum
+* Silver
+* Tin
+* Titanium
+* Tungsten
+* Uranium
+* Zinc
