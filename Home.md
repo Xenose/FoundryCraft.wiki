@@ -1,3 +1,3 @@
 Welcome to the FoundryCraft wiki!
 
-Current Blocks Implemented
+Current [Blocks](https://github.com/Xenose/FoundryCraft.wiki.git) Implemented
